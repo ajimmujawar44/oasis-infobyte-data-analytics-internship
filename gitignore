@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------------------
+# Oasis Infobyte Data Science Internship - Ajim Mujawar
+# ---------------------------------------------------------------------------
+
+# --- Raw datasets (large and/or subject to their own licences; see README) ---
+*.csv
+*.zip
+*.rar
+*.xlsx
+*.parquet
+
+# ...but keep the two small result files that the notebooks produce
+!titanic_cleaned.csv
+!test_predictions.csv
+
+# --- Cache created by the fraud-detection notebook (can be re-generated) ---
+cache/
+*.joblib
+*.pkl
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+
+# --- Operating system files ---
+.DS_Store
+Thumbs.db
+desktop.ini
